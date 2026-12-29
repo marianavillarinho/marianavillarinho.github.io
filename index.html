@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariana Villarinho · Processos, Governança e PMO</title>
+<meta name="description" content="Portfólio interativo de Mariana Villarinho: processos, governança e PMO, com olhar de cliente e produto. Cases, trajetória, cursos e o uso de IA no dia a dia.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://marianavillarinho.github.io/">
+<meta property="og:title" content="Mariana Villarinho · Processos, Governança e PMO">
+<meta property="og:description" content="Portfólio interativo: cases, trajetória, board de cursos e o uso de IA no dia a dia, com olhar de cliente e produto.">
+<meta property="og:image" content="https://marianavillarinho.github.io/capa-portfolio.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Capa do portfólio interativo de Mariana Villarinho">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://marianavillarinho.github.io/capa-portfolio.png">
+<meta name="claude:search" content="Portfólio profissional interativo em português de uma especialista em projetos, processos, PMO e Customer Experience. Tem um fluxo de valor clicável, lentes de perfil que destacam a experiência, quatro cases com fluxos as-is e to-be, um simulador de triagem de projetos e uma seção de cursos em quadro Kanban no estilo Jira com cartões arrastáveis, recomendações de colegas em formato de respostas de pesquisa e um case sobre a construção da própria página com IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#e9eaec,#141517);
+--card:light-dark(#ffffff,#1e2023);
+--ink:light-dark(#111214,#ecedef);
+--mute:light-dark(#555a62,#a3a8b0);
+--line:light-dark(#cfd2d7,#2e3136);
+--acc:#0f7c86;
+--acc-ink:light-dark(#0b6169,#4fc3cc);
+--acc2:#4fc3cc;--acc-h:#0b6169;--acc-sh:rgba(15,124,134,.5);
+--soft:light-dark(#f4f5f6,#191b1e);
+--dark:light-dark(#111214,#0b0c0d);
+--ok:light-dark(#0b7a4b,#36c48a);
+--wip:light-dark(#0a5cff,#6b9bff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:700;letter-spacing:-.02em}
+h1{font-size:clamp(38px,5.4vw,58px);font-weight:800}
+h2{font-size:clamp(30px,3.6vw,44px)}
+h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.kick{font-size:14px;font-weight:600;color:var(--acc-ink);margin-bottom:10px}
+
+/* nav */
+.skip{position:absolute;left:16px;top:-60px;z-index:50;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px);max-width:none}
+nav .me{flex:none;white-space:nowrap;text-decoration:none;display:flex;align-items:center;gap:10px}
+nav .me .logo{flex:none;color:var(--ink);display:flex}
+.logo path.mv{stroke-dasharray:140;stroke-dashoffset:0}
+.logo .halo{transform-origin:43px 6px;transition:transform .3s,opacity .3s;opacity:.28}
+nav .me:hover .logo path.mv{animation:draw .9s ease-out}
+nav .me:hover .logo .halo{transform:scale(1.35);opacity:.45}
+@keyframes draw{from{stroke-dashoffset:140}to{stroke-dashoffset:0}}
+nav .me b{display:block;font-size:17px;letter-spacing:-.01em;line-height:1.15}
+nav .me small{display:block;font-size:13px;color:var(--mute);line-height:1.2}
+nav .tools{display:flex;align-items:center;gap:10px;flex:none}
+.theme{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center}
+.theme .sun{display:none}
+:root.is-dark .theme .sun{display:block}:root.is-dark .theme .moon{display:none}
+.navcta{min-height:42px;padding:8px 16px}
+@media(max-width:640px){nav .navcta{display:none}}
+@media(max-width:560px){nav .me small{display:none}}
+nav .links{display:flex;gap:2px;margin-left:auto;min-width:0;overflow-x:auto;scrollbar-width:none}
+nav .links a{flex:none;text-decoration:none;padding:8px 8px;border-radius:8px;font-size:14.5px;color:var(--mute)}
+nav .links a:hover{background:var(--card);color:var(--ink)}
+@media(max-width:1260px){nav .links{display:none}nav .tools{margin-left:auto}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.status{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:500;margin-bottom:22px}
+.status b{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 22%,transparent)}
+.hero h1 span{display:block;color:var(--mute);font-weight:500;font-size:clamp(22px,2.6vw,30px);letter-spacing:-.01em;margin-top:14px;line-height:1.2}
+.hero .lead{margin-top:20px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--ink);background:transparent}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.pri:hover{background:var(--acc-h)}
+.btn:hover{background:var(--card)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;font-size:15px;color:var(--mute)}
+.facts b{color:var(--ink);font-size:22px;display:block;font-weight:700}
+
+/* value flow */
+.flow{background:var(--dark);color:#ecedef;border-radius:18px;padding:clamp(18px,2.4vw,28px);box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.flow-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;color:#a3a8b0;margin-bottom:18px}
+.flow-top span:last-child{color:var(--acc2)}
+.rail{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.rail:before{content:"";position:absolute;left:10%;right:10%;top:23px;height:3px;background:#2e3136;border-radius:3px}
+.rail .fill{position:absolute;left:10%;top:23px;height:3px;background:var(--acc);border-radius:3px;transition:width .35s}
+.step{position:relative;background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:8px;color:#a3a8b0;font-size:14px;font-weight:500;min-height:44px}
+.step i{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#1e2023;border:3px solid #2e3136;font-style:normal;font-weight:700;color:#ecedef;transition:.25s}
+.step[aria-pressed=true]{color:#fff}
+.step[aria-pressed=true] i{background:var(--acc);border-color:var(--acc);transform:scale(1.08)}
+.step.done i{border-color:var(--acc)}
+.panel{margin-top:22px;background:#1a1c1f;border:1px solid #2e3136;border-radius:12px;padding:20px;min-height:228px}
+.panel h3{color:#fff;font-size:22px}
+.panel .tag{display:inline-block;font-size:13px;color:var(--acc2);font-weight:600;margin-bottom:6px}
+.panel p{color:#c9ccd1;margin-top:8px}
+.panel ul{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.panel li{font-size:13px;padding:4px 10px;border-radius:99px;background:#26292d;color:#dfe1e4}
+.flow-nav{display:flex;justify-content:space-between;margin-top:14px;gap:8px}
+.flow-nav button{background:#26292d;border:0;color:#ecedef;border-radius:8px;min-height:40px;padding:8px 14px;font-size:14px}
+.flow-nav button:hover{background:#33363b}
+@media(max-width:480px){.step{font-size:12px}.step i{width:40px;height:40px}.rail:before,.rail .fill{top:19px}}
+
+/* lens */
+.lensbar{background:var(--card);border-block:1px solid var(--line)}
+.lens{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding-block:18px}
+.lens > span{font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{min-height:44px;padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:var(--soft);font-weight:500;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lens p{flex-basis:100%;color:var(--mute);font-size:15px}
+
+/* skills meters */
+.meters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px}
+@media(max-width:900px){.meters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.meters{grid-template-columns:minmax(0,1fr)}}
+.meter{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;transition:.25s}
+.meter.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.meter h3{font-size:19px}
+.meter p{color:var(--mute);font-size:15px;margin-top:8px}
+.meter ul{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.meter li{font-size:13px;padding:3px 9px;border-radius:6px;background:var(--soft);border:1px solid var(--line)}
+
+/* cases */
+.cases{background:var(--card);border-block:1px solid var(--line)}
+.car{display:grid;grid-template-columns:64px minmax(0,1fr) 64px;gap:14px;align-items:center;margin-top:40px}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;gap:20px;scrollbar-width:none;border-radius:18px}
+.track::-webkit-scrollbar{display:none}
+.track>.case{flex:0 0 100%;scroll-snap-align:start;margin:0}
+.arrow{width:64px;height:64px;border-radius:50%;border:0;background:var(--acc);color:#fff;font-size:28px;font-weight:700;box-shadow:0 10px 24px -10px var(--acc-sh);transition:transform .15s}
+.arrow:hover{transform:scale(1.08)}
+.arrow:disabled{background:var(--line);color:var(--mute);box-shadow:none;cursor:default;transform:none}
+.cdots{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:18px}
+.cdots button{min-height:44px;padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:var(--soft);font-size:15px}
+.cdots button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:700px){.car{grid-template-columns:minmax(0,1fr)}.arrow{display:none}}
+.case{margin-top:40px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg)}
+.case-h{display:flex;flex-direction:column;gap:12px;align-items:flex-start;padding:22px clamp(18px,3vw,32px);background:var(--card);border-bottom:1px solid var(--line)}
+.case-h h3{font-size:clamp(22px,2.4vw,28px)}
+.badges{display:flex;flex-wrap:wrap;gap:6px}
+.badge{font-size:13px;font-weight:600;padding:4px 10px;border-radius:6px;background:var(--soft);border:1px solid var(--line)}
+.badge.o{background:var(--acc);color:#fff;border-color:var(--acc)}
+.case-b{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);padding:clamp(18px,3vw,32px)}
+@media(max-width:900px){.case-b{grid-template-columns:minmax(0,1fr)}}
+.case-b h4{margin:22px 0 8px;font-size:15px;font-weight:700}
+.case-b h4:first-child{margin-top:0}
+.case-b p,.case-b li{color:var(--mute)}
+.case-b ul{margin:0;padding-left:20px}
+.case-b li{margin:4px 0}
+.toggle{display:inline-flex;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:4px;gap:4px;margin-bottom:16px}
+.toggle button{border:0;background:none;min-height:40px;padding:6px 16px;border-radius:7px;font-weight:600;font-size:15px}
+.toggle button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink)!important;margin:0!important}
+.steps li i{width:34px;height:34px;border-radius:8px;display:grid;place-items:center;font-style:normal;font-weight:700;background:var(--soft);border:1px solid var(--line);font-size:14px}
+.steps li small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.steps.asis li{border-style:dashed;opacity:.92}
+.steps.asis li i{color:#c1121f}
+.steps.tobe li i{background:var(--acc);color:#fff;border-color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span,.chips button{font-size:14px;padding:6px 11px;border-radius:8px;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.chips button{min-height:38px}
+.chips button[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.churn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:4px}
+.churn div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.churn b{display:block;margin-bottom:6px}
+.churn p{font-size:14px}
+.dash{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:4px}
+.dash-h{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute);margin-bottom:12px;flex-wrap:wrap}
+.dash-h b{color:var(--ink)}
+.bars{display:grid;gap:7px}
+.bar{display:grid;grid-template-columns:58px minmax(0,1fr);gap:10px;align-items:center;font-size:13px;color:var(--mute)}
+.bar span{height:14px;border-radius:4px;background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--acc) 70%,transparent) 0 6px,color-mix(in srgb,var(--acc) 45%,transparent) 6px 12px);transition:width .4s}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+
+/* simulator */
+.sim{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:4px}
+.sim label{display:grid;grid-template-columns:96px minmax(0,1fr) 22px;gap:10px;align-items:center;font-size:15px;margin:8px 0}
+.sim input[type=range]{accent-color:var(--acc);height:30px}
+.sim .chk{display:flex;gap:10px;align-items:center;grid-template-columns:none;min-height:44px}
+.sim .chk input{width:20px;height:20px;accent-color:var(--acc)}
+.verdict{margin-top:12px;border-radius:10px;padding:14px;background:var(--soft);border:1px solid var(--line)}
+.verdict b{display:block;font-size:18px}
+.verdict.go{border-color:var(--ok)}.verdict.go b{color:var(--ok)}
+.verdict.hold b{color:var(--wip)}
+.verdict.stop{border-color:#c1121f}.verdict.stop b{color:#c1121f}
+.verdict p{font-size:14px;margin-top:4px}
+
+/* timeline */
+.vt{list-style:none;margin:40px 0 0;padding:0;position:relative}
+.vt>li{display:grid;grid-template-columns:110px 28px minmax(0,1fr);gap:0 18px;position:relative;transition:opacity .2s}
+.vt>li:before{content:"";position:absolute;left:calc(110px + 18px + 13px);top:0;bottom:0;width:2px;background:var(--line)}
+.vt>li:first-child:before{top:22px}.vt>li:last-child:before{bottom:auto;height:22px}
+.vt .yr{font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.02em;line-height:1;padding-top:10px;text-align:right}
+.vt .yr small{display:block;font-size:13px;font-weight:500;color:var(--mute);letter-spacing:0;margin-top:6px}
+.vt .dot{position:relative;z-index:1;width:28px;height:28px;margin-top:8px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
+.vt li.pj .dot{border-radius:7px}
+.vt li.now .dot{background:var(--acc);border-color:var(--acc);box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 22%,transparent)}
+.vt .it{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:16px}
+.vt h3{font-size:19px}
+.vt h3 span{color:var(--mute);font-weight:500}
+.vt .it>p{color:var(--mute);margin-top:6px}
+.vt .lv{margin-top:10px;font-size:15px}
+.vt .lv b{color:var(--acc-ink)}
+.vt details{margin-top:10px}
+.vt summary{cursor:pointer;font-weight:600;font-size:15px;min-height:36px;display:flex;align-items:center;gap:8px;list-style:none}
+.vt summary::-webkit-details-marker{display:none}
+.vt summary:after{content:"+";font-size:18px;color:var(--mute)}
+.vt details[open] summary:after{content:"−"}
+.vt summary em{font-style:normal;font-size:12px;font-weight:700;background:var(--acc);color:#fff;border-radius:99px;padding:1px 8px;display:none}
+body[data-lens] .vt summary em.on{display:inline-block}
+.vt ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.vt ul li{padding:6px 10px 6px 14px;border-left:3px solid var(--line);color:var(--mute);border-radius:0 6px 6px 0}
+body[data-lens] .vt ul li.hit{border-left-color:var(--acc);color:var(--ink);background:color-mix(in srgb,var(--acc) 8%,transparent)}
+body[data-lens] .vt>li.miss{opacity:.45}
+.vt li.now .it{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+@media(max-width:640px){.vt>li{grid-template-columns:22px minmax(0,1fr);gap:0 14px}.vt>li:before{left:10px}.vt .yr{grid-column:2;text-align:left;padding:0 0 8px;font-size:22px}.vt .yr small{display:inline;margin-left:8px}.vt .dot{grid-row:1/3;grid-column:1;width:22px;height:22px;margin-top:2px}.vt .it{grid-column:2}}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:8px}}
+.job .when{font-size:14px;color:var(--mute)}
+.job .when b{display:block;color:var(--ink);font-size:16px}
+.job h3{font-size:19px}
+.job h3 small{font-weight:500;color:var(--mute);font-size:15px;letter-spacing:0}
+.job ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.job li{padding:6px 10px 6px 14px;border-left:3px solid var(--line);color:var(--mute);transition:.2s;border-radius:0 6px 6px 0}
+body[data-lens] .job li.hit{border-left-color:var(--acc);color:var(--ink);background:color-mix(in srgb,var(--acc) 8%,transparent)}
+body[data-lens] .job li:not(.hit){opacity:.55}
+
+/* vozes */
+.vozes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;align-items:start}
+@media(max-width:960px){.vozes{grid-template-columns:minmax(0,1fr)}}
+.voz{background:var(--bg);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.voz-h{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute);background:var(--card)}
+.voz-b{padding:18px}
+.voz-q{font-size:14px;color:var(--mute);font-weight:600}
+.voz blockquote{margin:8px 0 0;font-size:17px;line-height:1.5}
+.voz blockquote:before{content:"“";display:block;font-size:54px;line-height:.6;color:var(--acc);font-weight:800;margin:10px 0 4px}
+.voz mark{background:color-mix(in srgb,var(--acc) 18%,transparent);color:inherit;padding:0 2px;border-radius:3px}
+.voz .full{display:none;margin-top:10px;font-size:15px;color:var(--mute);white-space:pre-line}
+.voz.open .full{display:block}.voz.open blockquote{display:none}
+.voz .more{margin-top:12px;background:none;border:0;padding:6px 0;min-height:40px;color:var(--acc-ink);font-weight:600;font-size:15px}
+.voz .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.voz .tags span{font-size:13px;padding:3px 9px;border-radius:6px;background:var(--card);border:1px solid var(--line)}
+.voz-f{margin-top:auto;padding:14px 18px;border-top:1px solid var(--line);background:var(--card);display:flex;align-items:center;gap:12px}
+.voz-f i{flex:none;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-style:normal;font-weight:700;font-size:14px}
+.voz-f b{display:block;line-height:1.25}
+.voz-f span{font-size:14px;color:var(--mute)}
+.voz-f a{text-decoration:none}
+
+/* kanban */
+.kbsec{background:var(--dark);color:#ecedef}
+.kbsec .lead{color:#a3a8b0}
+.kbsec .kick{color:var(--acc2)}
+.kb-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:30px}
+.kb-tools .seg button{background:#1e2023;border-color:#33363b;color:#ecedef}
+.kb-tools .seg button[aria-pressed=true]{background:#ecedef;color:#111214;border-color:#ecedef}
+.kb-sum{font-size:15px;color:#a3a8b0}
+.kb-sum b{color:#fff;font-size:20px}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+@media(max-width:900px){.board{grid-template-columns:minmax(0,1fr)}}
+.col{background:#1a1c1f;border:1px solid #2e3136;border-radius:14px;padding:12px;min-height:180px;transition:.15s}
+.col.over{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,#1a1c1f)}
+.col-h{display:flex;justify-content:space-between;align-items:center;padding:4px 6px 12px;font-size:14px;font-weight:600;color:#c9ccd1}
+.col-h em{font-style:normal;font-size:13px;background:#2a2d31;padding:2px 8px;border-radius:99px;color:#c9ccd1}
+.cards{display:grid;gap:10px;align-content:start;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#55595f transparent;padding-right:2px}
+.cards.sc{padding-right:8px}
+.cards::-webkit-scrollbar{width:8px}.cards::-webkit-scrollbar-thumb{background:#55595f;border-radius:8px}
+.col-more{display:block;width:100%;margin-top:10px;min-height:40px;border:1px dashed #44484e;border-radius:10px;background:none;color:#c9ccd1;font-size:14px;font-weight:600}
+.col-more:hover{border-color:var(--acc2);color:#fff}
+.board{align-items:start}
+.col{min-height:0}
+.cards{overflow:visible}
+.kc{padding:10px 12px}
+.kc .m{margin-top:8px}
+.kc .ap{font-size:12px;margin-top:6px;padding:2px 8px;display:inline-block!important}
+.kc .open{all:unset;cursor:pointer;display:block}
+.kc .open:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+dialog{border:0;border-radius:16px;padding:0;max-width:min(560px,calc(100vw - 32px));width:100%;background:var(--card);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(10,10,12,.6)}
+.dlg-h{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}
+.dlg-h button{border:0;background:var(--soft);border-radius:8px;min-width:44px;min-height:44px;font-size:20px}
+.dlg-b{padding:20px 22px 24px}
+.dlg-b h3{font-size:24px;margin:8px 0 6px}
+.dlg-b p{color:var(--mute)}
+.dlg-f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.dlg-f div{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--mute)}
+.dlg-f b{display:block;color:var(--ink);font-size:15px}
+.cert{border:1px dashed var(--line);border-radius:12px;padding:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.cert span{font-size:14px;color:var(--mute)}
+@media(max-width:480px){.dlg-f{grid-template-columns:minmax(0,1fr)}}
+.kc{background:#ecedef;color:#111214;border-radius:10px;padding:12px 14px;cursor:grab;border:1px solid transparent;transition:transform .15s,box-shadow .15s}
+.kc:hover{box-shadow:0 8px 20px -10px rgba(0,0,0,.6);transform:translateY(-1px)}
+.kc.drag{opacity:.4}
+.kc.ph{background:#26292d;color:#ecedef;border:1px dashed #6b6f75}
+.kc .t{font-weight:600;font-size:15px;line-height:1.3}
+.kc .d{font-size:13px;color:#555a62;margin-top:4px}
+.kc.ph .d{color:#a3a8b0}
+.kc .m{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;font-size:12.5px}
+.kc .key{font-weight:600;color:#555a62}
+.kc.ph .key{color:#a3a8b0}
+.kc .lbl{padding:2px 8px;border-radius:4px;font-weight:600;font-size:13px}
+.kc .h{margin-left:auto;font-weight:600}
+.kc .mv{margin-left:6px;border:0;border-radius:6px;background:#d6d8dc;min-width:34px;min-height:30px;font-size:14px}
+.kc.ph .mv{background:#3a3d42;color:#ecedef}
+.kc .bar2{height:5px;border-radius:5px;background:#d6d8dc;margin-top:10px;overflow:hidden}
+.kc .bar2 i{display:block;height:100%;background:var(--wip);width:60%}
+.L-proc{background:#ffe1d1;color:#8a2a00}.L-prod{background:#dbe6ff;color:#0a3aa8}.L-agil{background:#e6e0ff;color:#4a2aa8}
+.L-ia{background:#111214;color:#fff}.L-dados{background:#d7f2e6;color:#065c38}.L-neg{background:#fff0c2;color:#6b4e00}.L-qual{background:#ffd9df;color:#8f0f26}
+.kb-foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-top:16px;font-size:14px;color:#a3a8b0}
+.kb-foot button{background:none;border:1px solid #33363b;color:#ecedef;border-radius:8px;min-height:40px;padding:6px 14px}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+@media(max-width:800px){.edu{grid-template-columns:minmax(0,1fr)}}
+.edu div{border-top:3px solid var(--acc);padding-top:12px}
+.edu b{display:block;color:#fff}
+.edu span{color:#a3a8b0;font-size:15px}
+
+/* ia */
+.ia{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+@media(max-width:800px){.ia{grid-template-columns:minmax(0,1fr)}}
+.ia div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.ia code{font-size:13px;display:block;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:12px;color:var(--mute);white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace}
+.ia p{color:var(--mute);margin-top:8px;font-size:15px}
+
+/* ai case */
+.aicase{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);margin-top:34px;align-items:start}
+@media(max-width:900px){.aicase{grid-template-columns:minmax(0,1fr)}}
+.roles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:560px){.roles{grid-template-columns:minmax(0,1fr)}}
+.roles>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.roles>div:first-child{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.roles ul{margin:10px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+.roles li{margin:5px 0}
+.rule{grid-column:1/-1;font-weight:600;padding:14px 16px;border-radius:12px;background:color-mix(in srgb,var(--acc) 12%,var(--card))}
+.rel{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rel li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.rel li>b{height:34px;border-radius:8px;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:14px}
+.rel h4{margin:0;font-size:16px}
+.rel p{color:var(--mute);font-size:15px;margin-top:2px}
+.rel .chg{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rel .chg span{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--soft);border:1px solid var(--line)}
+
+/* ferramentas */
+.tg-tabs{margin-top:28px}
+.tg-tabs button small{font-size:13px;opacity:.7;margin-left:6px}
+.tg-panel{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px);min-height:150px}
+.tg-panel p{color:var(--mute);margin-bottom:16px}
+.tg-items{display:flex;flex-wrap:wrap;gap:10px}
+.tg-items span{font-size:16px;font-weight:500;padding:10px 16px;border-radius:10px;background:var(--soft);border:1px solid var(--line);opacity:0;transform:translateY(8px);animation:pop .35s ease-out forwards}
+.tg-items span:hover{border-color:var(--acc);color:var(--acc-ink)}
+@keyframes pop{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.tg-items span{opacity:1;transform:none}}
+/* vt scroll */
+.vt>li.past:before{background:var(--ink)}
+.vt>li.past .dot{background:var(--ink)}
+.vt>li.cur .dot{background:var(--acc);border-color:var(--acc);box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 22%,transparent)}
+.vt>li.cur .it{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.vt>li .it{transition:border-color .25s,box-shadow .25s}
+.vt .dot{transition:background .25s,border-color .25s,box-shadow .25s}
+/* stats */
+.stats{background:var(--dark);color:#ecedef}
+.stats-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:clamp(22px,3vw,34px) max(5vw,16px)}
+.stats-g>div{padding:4px 20px;border-left:1px solid #2e3136}
+.stats-g>div:first-child{border-left:0;padding-left:0}
+.stats-g b{display:block;font-size:clamp(30px,3.6vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1.05;color:var(--acc2)}
+.stats-g span{color:#c9ccd1;font-size:15px}
+@media(max-width:760px){.stats-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 0}.stats-g>div:nth-child(3){border-left:0;padding-left:0}}
+/* formação */
+.form-g{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px;margin-top:30px}
+@media(max-width:900px){.form-g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.form-g{grid-template-columns:minmax(0,1fr)}}
+.fc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.fc.main{background:var(--acc);border-color:var(--acc);color:#fff}
+.fc.main p,.fc.main small,.fc.main .ft{color:rgba(255,255,255,.85)}
+.fc.main h3{font-size:clamp(22px,2.2vw,26px)}
+.fc .ft{font-size:13px;font-weight:600;color:var(--acc-ink)}
+.fc p{color:var(--mute);font-size:15px}
+.fc small{margin-top:auto;padding-top:10px;font-size:14px;color:var(--mute)}
+.fc.wipc{border-style:dashed;border-color:var(--wip)}
+.fc.wipc .ft{color:var(--wip)}
+.kc .ap{font-size:13px;margin-top:8px;padding:6px 8px;border-radius:6px;background:#dfe7e8;color:#0b4e54;display:block}
+.kc .ap b{font-weight:700}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:900px){.contact{grid-template-columns:minmax(0,1fr)}}
+.ticket{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.ticket-h{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute);margin-bottom:14px;flex-wrap:wrap}
+.ticket-h b{color:var(--ink)}
+.ticket label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
+.ticket select,.ticket input,.ticket textarea{width:100%;font-size:16px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--soft);min-height:46px}
+.ticket textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
+.prio{display:flex;flex-wrap:wrap;gap:6px}
+.prio button{min-height:42px;padding:6px 14px;border-radius:8px;border:1px solid var(--line);background:var(--soft);font-size:15px}
+.prio button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.out{margin-top:16px;display:none;background:var(--soft);border:1px dashed var(--line);border-radius:10px;padding:14px;font-size:15px}
+.out.show{display:block}
+.out pre{white-space:pre-wrap;margin:8px 0 12px;font:inherit;color:var(--mute)}
+.out .row{display:flex;flex-wrap:wrap;gap:8px}
+.chan{display:grid;gap:10px;margin-top:26px}
+.chan a,.chan div{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;text-decoration:none;min-height:56px}
+.chan span{color:var(--mute);font-size:14px}
+.chan b{overflow-wrap:anywhere}
+.tk-ch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:560px){.tk-ch{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tk-b{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px 8px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);text-decoration:none;min-height:96px;font-size:16px;text-align:center;transition:transform .15s,border-color .15s,box-shadow .15s}
+.tk-b:hover,.tk-b:focus-visible{border-color:var(--acc);transform:translateY(-2px);box-shadow:0 6px 18px color-mix(in srgb,var(--acc) 18%,transparent)}
+.tk-b svg{width:26px;height:26px;flex:none;color:var(--acc)}
+.tk-b span{min-width:0}
+.tk-mw{position:relative;display:grid}
+.tk-mw>.tk-b{width:100%;font:inherit;cursor:pointer}
+.tk-menu{position:absolute;z-index:30;top:calc(100% + 8px);left:50%;transform:translateX(-50%);width:max-content;min-width:220px;max-width:calc(100vw - 32px);background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.35);padding:8px;display:grid;gap:2px}
+.tk-menu[hidden]{display:none}
+.tk-menu p{font-size:14px;color:var(--mute);padding:6px 10px 8px;border-bottom:1px solid var(--line);margin-bottom:4px;overflow-wrap:anywhere}
+.tk-menu button,.tk-menu a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:8px;border:0;background:none;text-align:left;text-decoration:none;font-size:15px;color:var(--ink)}
+.tk-menu button{font-weight:600;color:var(--acc-ink)}
+.tk-menu button:hover,.tk-menu a:hover{background:var(--soft)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);z-index:60;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.copy{border:1px solid var(--line);background:var(--soft);border-radius:8px;min-height:38px;padding:4px 12px;font-size:14px}
+.loc{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.loc li{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
+.loc svg{width:16px;height:16px;color:var(--acc-ink)}
+/* lente: efeito na página inteira */
+body[data-lens] .meter:not(.on){opacity:.45;filter:grayscale(1)}
+.meter.on{background:color-mix(in srgb,var(--acc) 10%,var(--card));transform:translateY(-4px)}
+body[data-lens] .vt>li.miss{opacity:.3;filter:grayscale(1)}
+body[data-lens] .vt>li:not(.miss):not(.now) .it{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+body[data-lens] .vt ul li.hit{border-left-width:5px;font-weight:500}
+body[data-lens] .vt ul li:not(.hit){opacity:.5}
+.cdots button.lhit{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.cdots button.lmiss{opacity:.45}
+.case.lhit .case-h{background:color-mix(in srgb,var(--acc) 12%,var(--card))}
+.tg-tabs button.lhit{box-shadow:0 0 0 2px var(--acc)}
+.tg-tabs button.lmiss{opacity:.5}
+.kc.lmiss{opacity:.35}
+.kc.lhit{box-shadow:0 0 0 3px var(--acc2)}
+.lensflag{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 16px;border-radius:99px;background:var(--acc);color:#fff;font-size:14px;box-shadow:0 12px 30px -10px rgba(0,0,0,.5)}
+.lensflag[hidden]{display:none}
+.lensflag button{border:0;border-radius:50%;width:32px;height:32px;background:rgba(255,255,255,.2);color:#fff;font-size:18px}
+.npsq{margin:0 0 12px;font-size:16px;line-height:1.5;padding:10px 14px;border-left:3px solid var(--acc);background:var(--soft);border-radius:0 8px 8px 0}
+.tree{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.tree li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px;align-items:center;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);animation:tin .35s both}
+.tree li span{font-size:13px;color:var(--mute)}
+.tree li+li{margin-left:14px}.tree li+li+li{margin-left:28px}.tree li+li+li+li{margin-left:42px}
+@media(max-width:480px){.tree li{grid-template-columns:minmax(0,1fr);gap:2px}.tree li+li,.tree li+li+li,.tree li+li+li+li{margin-left:0}}
+@keyframes tin{from{opacity:0;transform:translateX(-8px)}}
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+</head>
+<body>
+<a class="skip" href="#inicio">Pular para o conteúdo</a>
+
+<nav aria-label="Seções">
+  <div class="wrap">
+    <a class="me" href="#inicio" aria-label="Mariana Villarinho, voltar ao início">
+      <span id="logo" class="logo"></span>
+      <span><b>Mariana Villarinho</b><small>Processos · Governança · PMO · CX · Produto</small></span>
+    </a>
+    <div class="links">
+      <a href="#cases">Cases</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#recomendacoes">Recomendações</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#ferramentas">Ferramentas</a>
+      <a href="#ia">Case de IA</a>
+      <a href="#contato">Contato</a>
+    </div>
+    <div class="tools">
+      <button type="button" class="theme" id="theme" aria-label="Alternar tema claro e escuro"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor"/><g class="sun" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg></button>
+      <a class="btn pri navcta" href="#contato">Fale comigo</a>
+    </div>
+  </div>
+</nav>
+
+<header id="inicio" class="band">
+  <div class="wrap hero">
+    <div>
+      <div class="status"><b></b>Disponível para vagas e projetos</div>
+      <h1>Mariana Villarinho
+        <span>Processos, governança e PMO, com olhar de cliente e produto.</span></h1>
+      <p class="lead">Estruturo processos e governança que tiram o trabalho do improviso, com a escuta de quem usa e a linguagem de quem constrói. Automação e IA aplicadas onde geram resultado de verdade.</p>
+      <div class="ctas">
+        <a class="btn pri" href="#cases">Ver os cases</a>
+        <a class="btn" href="#contato">Abra um chamado</a>
+        <a class="btn" id="cvbtn" href="Mariana-Villarinho-Curriculo.pdf" target="_blank" rel="noopener" title="Abre o PDF em uma nova aba">Baixar currículo</a>
+      </div>
+      <div class="facts">
+        <div><b>5+ anos</b>em CX, processos e projetos</div>
+        <div><b>MBA</b>Gestão de Processos e Projetos</div>
+        <div><b>Black Belt</b>Lean Six Sigma em andamento</div>
+      </div>
+    </div>
+
+    <div class="flow" aria-label="Como eu trabalho, em cinco etapas">
+      <div class="flow-top"><span>Como eu trabalho · clique nas etapas</span><span id="fcount">1 de 5</span></div>
+      <div class="rail" id="rail"><div class="fill" id="fill"></div></div>
+      <div class="panel" id="panel" aria-live="polite"></div>
+      <div class="flow-nav">
+        <button id="fprev" type="button">← Etapa anterior</button>
+        <button id="fnext" type="button">Próxima etapa →</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="lensbar" aria-label="Lentes de perfil">
+  <div class="wrap lens band" style="padding-block:18px">
+    <span>Ver meu perfil pela lente de</span>
+    <div class="seg" id="lens">
+      <button type="button" data-l="proc" aria-pressed="false">Processos, governança e PMO</button>
+      <button type="button" data-l="cx" aria-pressed="false">Customer Experience</button>
+      <button type="button" data-l="prod" aria-pressed="false">Produto</button>
+      <button type="button" data-l="tech" aria-pressed="false">Tech e IA</button>
+    </div>
+    <p id="lensmsg">Escolha uma lente e a página destaca as competências e as entregas da trajetória que importam para a sua vaga.</p>
+  </div>
+</section>
+
+<section id="perfil" class="band">
+  <div class="wrap">
+    <div class="kick">Perfil multidisciplinar</div>
+    <h2>Quatro áreas, uma mesma forma de pensar</h2>
+    <p class="lead" style="margin-top:14px">O foco principal é processos, governança e PMO. CX me deu a escuta do cliente e a leitura de métricas; Produto e tecnologia me dão a linguagem de quem constrói a solução.</p>
+    <div class="meters" id="meters"></div>
+  </div>
+</section>
+
+<section id="cases" class="band cases">
+  <div class="wrap">
+    <div class="kick">Cases</div>
+    <h2>Quatro processos que eu estruturei</h2>
+    <p class="lead" style="margin-top:14px">Em todos, o ponto de partida era um problema sem processo definido. Dados e resultados das empresas são confidenciais, então aqui mostro o raciocínio, o desenho e as ferramentas.</p>
+
+    <div class="car">
+      <button type="button" class="arrow" id="cprev" aria-label="Case anterior">←</button>
+      <div class="track" id="track" tabindex="0" aria-label="Cases, deslize ou use as setas">
+    <article class="case" id="case-1" data-ls="proc cx prod">
+      <div class="case-h">
+        <h3>Processo de chargeback e estudo de churn</h3>
+        <div class="badges"><span class="badge o">Feito individualmente</span><span class="badge">Healthtech · educação médica</span><span class="badge">CX Retenção</span></div>
+      </div>
+      <div class="case-b">
+        <div>
+          <h4>Problema</h4>
+          <p>Não havia processo de chargeback. As contestações de cobrança não tinham fluxo, dono ou base de dados, e o churn que vinha por esse caminho não era lido com o resto dos cancelamentos.</p>
+          <h4>O que eu fiz</h4>
+          <ul>
+            <li>Desenhei o fluxo as-is e to-be no Miro e organizei a execução em um Kanban no Jira.</li>
+            <li>Montei a base em Excel e um dashboard para acompanhar o fenômeno mês a mês, incluindo dados do gateway de pagamento Iugu.</li>
+            <li>Mapeei churn voluntário e involuntário e todos os caminhos de cancelamento.</li>
+            <li>Criei a rotina de report mensal para a empresa, com foco em Produto, e levei o tema para a cerimônia quinzenal de CX.</li>
+          </ul>
+          <h4>Caminhos de cancelamento mapeados</h4>
+          <div class="chips"><span>App</span><span>Play Store e App Store</span><span>Bot de WhatsApp</span><span>Chargeback</span><span>Atendimento humano</span></div>
+          <h4>Ferramentas</h4>
+          <div class="chips"><span>Miro</span><span>Jira</span><span>Excel</span><span>Zendesk</span><span>Iugu</span></div>
+        </div>
+        <div>
+          <div class="toggle" role="group" aria-label="Estado do processo">
+            <button type="button" id="cb-asis" aria-pressed="false">As-is</button>
+            <button type="button" id="cb-tobe" aria-pressed="true">To-be</button>
+          </div>
+          <ol class="steps tobe" id="cbsteps"></ol>
+          <h4 style="margin-top:22px">Recortes do dashboard</h4>
+          <div class="dash">
+            <div class="dash-h"><b id="dimname">Volume mensal</b><span>escolha um recorte</span></div>
+            <div class="chips" id="dims" style="margin-bottom:14px"></div>
+            <div class="bars" id="dimbars"></div>
+            <p class="note">Visual ilustrativo com valores fictícios, só para mostrar a estrutura da análise. Os dados reais são confidenciais.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="case-2" data-ls="proc tech">
+      <div class="case-h">
+        <h3>Governança de projetos, da ideia à aprovação</h3>
+        <div class="badges"><span class="badge o">Junto com o gestor</span><span class="badge">Saúde suplementar · contexto regulado</span><span class="badge">PMO</span></div>
+      </div>
+      <div class="case-b">
+        <div>
+          <h4>Problema</h4>
+          <p>Não existia governança de projetos. Havia projetos e cotações com fornecedores em duplicidade, e nenhuma visão consolidada de riscos e benefícios antes de investir.</p>
+          <h4>O que eu fiz</h4>
+          <ul>
+            <li>Estruturei com meu gestor o processo da entrada da demanda até a aprovação, com critérios de impacto, benefício e risco.</li>
+            <li>Usei IA para acelerar a estruturação e redigi a Instrução Normativa e a estrutura do formulário de entrada.</li>
+            <li>Validei com a supervisão de Projetos e Resultados Estratégicos.</li>
+            <li>Alinhei com Compliance para construir o fluxo de aprovação no SoftExpert.</li>
+          </ul>
+          <h4>Ferramentas</h4>
+          <div class="chips"><span>SoftExpert</span><span>IA generativa</span><span>Mapeamento de processos</span><span>Documentação normativa</span></div>
+        </div>
+        <div>
+          <ol class="steps tobe" id="govsteps"></ol>
+          <h4 style="margin-top:22px">Teste a lógica da triagem</h4>
+          <div class="sim">
+            <label>Impacto <input id="s-imp" type="range" min="1" max="5" value="4"><output id="o-imp">4</output></label>
+            <label>Benefício <input id="s-ben" type="range" min="1" max="5" value="3"><output id="o-ben">3</output></label>
+            <label>Risco <input id="s-risk" type="range" min="1" max="5" value="2"><output id="o-risk">2</output></label>
+            <label class="chk"><input id="s-dup" type="checkbox"> Já existe projeto ou cotação parecida</label>
+            <div class="verdict" id="verdict"></div>
+            <p class="note">Simulação ilustrativa para mostrar o raciocínio. Não reproduz os critérios nem os pesos oficiais.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="case-3" data-ls="cx proc tech">
+      <div class="case-h">
+        <h3>Curadoria e automação da análise do NPS</h3>
+        <div class="badges"><span class="badge o">Junto com o Analista de CX</span><span class="badge">Saúde suplementar · autogestão</span><span class="badge">CX e automação</span></div>
+      </div>
+      <div class="case-b">
+        <div>
+          <h4>Problema</h4>
+          <p>A leitura das notas e dos comentários do NPS era manual. Cada comentário precisava ser lido, classificado e encaminhado, e o que o beneficiário escrevia não virava dado para priorizar.</p>
+          <h4>O que eu fiz</h4>
+          <ul>
+            <li>Criei a árvore de classificação das notas e dos comentários.</li>
+            <li>Defini com o Analista de CX a estratégia de classificação e as categorias, com maior participação minha nessa parte.</li>
+            <li>Transformei os comentários em dados e relatórios, identificando solicitações e casos de alta prioridade, que o Analista de CX encaminhava às áreas.</li>
+            <li>Essa lógica virou a base para o fornecedor Solvs desenvolver uma automação exclusiva no painel da pesquisa.</li>
+            <li>Acompanhei a contratação como ouvinte, com a negociação conduzida pelo meu gestor, e participei das reuniões de validação para homologar a entrega.</li>
+          </ul>
+          <h4>Resultado</h4>
+          <p>A classificação deixou de depender de trabalho manual.</p>
+          <h4>Ferramentas</h4>
+          <div class="chips"><span>Painel de NPS da Solvs</span><span>Árvore de classificação</span><span>Relatórios</span><span>Homologação</span></div>
+        </div>
+        <div>
+          <ol class="steps tobe" id="npssteps"></ol>
+          <h4 style="margin-top:22px">Teste a lógica da árvore</h4>
+          <div class="dash">
+            <div class="dash-h"><b>Comentário de exemplo</b><span>escolha um</span></div>
+            <div class="chips" id="npsex" style="margin-bottom:14px"></div>
+            <div id="npsout"></div>
+            <p class="note">Comentários fictícios e categorias ilustrativas, só para mostrar o raciocínio. Não são as categorias reais nem dados de beneficiários.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="case" id="case-4" data-ls="proc tech prod">
+      <div class="case-h">
+        <h3>Minha recolocação tratada como projeto, da planilha ao app Kandidata</h3>
+        <div class="badges"><span class="badge o">Idealização e produto: Mariana Villarinho</span><span class="badge">Desenvolvimento: Mariana Silva</span><span class="badge">Projetos, dados e produto</span></div>
+      </div>
+      <div class="case-b">
+        <div>
+          <h4>Problema</h4>
+          <p>Em dezembro encerrei meu ciclo no PASA e, no mesmo dia, decidi conduzir a busca pela próxima posição como um projeto. As vagas estavam espalhadas em várias plataformas, os prazos passavam despercebidos e não havia como saber o que funcionava: qual currículo gerava retorno, qual pretensão fazia sentido, onde estavam os gargalos.</p>
+          <h4>O que eu fiz</h4>
+          <ul>
+            <li>Criei uma planilha com três frentes de vagas: Plano A, Plano B e Extra, para renda complementar.</li>
+            <li>Padronizei o registro de cada vaga, com status, data de aplicação automática e alerta de prazo.</li>
+            <li>Passei a registrar versão do currículo, pretensão salarial e motivo de recusa, com uma lista de motivos que eu mesma defini.</li>
+            <li>Montei um dashboard de acompanhamento e uma aba de entrevistas.</li>
+            <li>Usei IA para automatizar processos dentro da planilha.</li>
+          </ul>
+          <h4>Da planilha ao aplicativo</h4>
+          <p>Depois de usar a planilha na prática, levei a ideia à desenvolvedora Mariana Silva e ela virou um aplicativo web: o <b>Kandidata</b>, seu quadro de candidaturas, construído com apoio de IA. O nome junta candidata e Kanban.</p>
+          <ul>
+            <li>Lista e quadro Kanban de vagas, com registro de entrevistas.</li>
+            <li>Controle de versões do currículo.</li>
+            <li>Dashboard com funil, plataformas e motivos de recusa.</li>
+          </ul>
+          <h4>Meu papel</h4>
+          <p>Ideia, definição do problema, do público e das funcionalidades, e organização do backlog. O desenvolvimento é da Mariana Silva. Hoje é um protótipo funcional em uso por nós duas, com melhorias priorizadas a partir do uso real.</p>
+          <h4>Ferramentas</h4>
+          <div class="chips"><span>Planilha</span><span>Dashboard</span><span>IA para automação</span><span>Backlog de produto</span><span>Aplicativo web</span><span>IA no desenvolvimento</span></div>
+        </div>
+        <div>
+          <ol class="steps tobe" id="rsteps"></ol>
+          <h4 style="margin-top:22px">Abas da planilha</h4>
+          <div class="dash">
+            <div class="dash-h"><b id="sheetname">Vagas</b><span>escolha uma aba</span></div>
+            <div class="chips" id="sheettabs" style="margin-bottom:14px"><button type="button" data-t="0" aria-pressed="true">Vagas</button><button type="button" data-t="1" aria-pressed="false">Dashboard</button><button type="button" data-t="2" aria-pressed="false">Entrevistas</button></div>
+            <div id="sheet"></div>
+            <p class="note">Estrutura real da planilha. Os números do dashboard são fictícios, só para mostrar a estrutura.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+      </div>
+      <button type="button" class="arrow" id="cnext" aria-label="Próximo case">→</button>
+    </div>
+    <div class="cdots" id="cdots"><button type="button" aria-pressed="true">Chargeback e churn</button><button type="button" aria-pressed="false">Governança de projetos</button><button type="button" aria-pressed="false">Automação do NPS</button><button type="button" aria-pressed="false">Recolocação e Kandidata</button></div>
+  </div>
+</section>
+
+<section id="trajetoria" class="band">
+  <div class="wrap">
+    <div class="kick">Trajetória</div>
+    <h2>Do atendimento à gestão de projetos</h2>
+    <p class="lead" style="margin-top:14px">Comecei no atendimento e, a cada etapa, fui somando escuta do cliente, métricas, processos e governança. Role a página para percorrer o caminho.</p>
+    <ol class="vt" id="vt"></ol>
+  </div>
+</section>
+
+<section id="recomendacoes" class="band cases">
+  <div class="wrap">
+    <div class="kick">Voz do cliente interno</div>
+    <h2>O que diz quem trabalhou comigo</h2>
+    <p class="lead" style="margin-top:14px">Três respostas abertas, como numa pesquisa de satisfação: duas de gestores diretos e uma de colega de equipe. Os textos são as recomendações publicadas no meu LinkedIn, sem edição.</p>
+    <div class="vozes" id="vozes"></div>
+    <div class="ctas"><a class="btn" href="https://www.linkedin.com/in/marianavillarinho/details/recommendations/" target="_blank" rel="noopener">Ver recomendações no LinkedIn</a></div>
+  </div>
+</section>
+
+<section id="formacao" class="band">
+  <div class="wrap">
+    <div class="kick">Formação</div>
+    <h2>Base acadêmica em processos, projetos e dados</h2>
+    <div class="form-g">
+      <div class="fc main"><span class="ft">MBA · 2025</span><h3>Gestão de Processos e Projetos</h3><p>Ênfase em Metodologias Ágeis e PMI</p><small>Universidade Veiga de Almeida</small></div>
+      <div class="fc"><span class="ft">Pós-graduação · 2024</span><h3>Big Data e Comunicação</h3><p>Dados aplicados à comunicação e à tomada de decisão</p><small>IBMR</small></div>
+      <div class="fc"><span class="ft">Graduação tecnológica · 2019</span><h3>Marketing</h3><p>Base em comunicação e comportamento do consumidor</p><small>Universidade Castelo Branco</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="cursos" class="band kbsec">
+  <div class="wrap">
+    <div class="kick">Aprendizado contínuo</div>
+    <h2>Meu board de cursos</h2>
+    <p class="lead" style="margin-top:14px">Do jeito que eu organizo qualquer demanda: backlog, em andamento e concluído. Arraste os cards entre as colunas ou use a seta de cada card.</p>
+    <div class="kb-tools">
+      <div class="seg" id="kbf"></div>
+      <div class="kb-sum"><b id="kbh">0 h</b> concluídas nas trilhas com carga horária informada</div>
+    </div>
+    <div class="board" id="board"></div>
+    <div class="kb-foot">
+      <span>Cards tracejados são sugestões de próximos passos.</span>
+      <button type="button" id="kbreset">Restaurar board</button>
+    </div>
+  </div>
+</section>
+
+<section id="ferramentas" class="band">
+  <div class="wrap">
+    <div class="kick">Ferramentas e métodos</div>
+    <h2>O que uso no dia a dia</h2>
+    <div class="seg tg-tabs" id="tgtabs" role="tablist" aria-label="Grupos de ferramentas"></div>
+    <div class="tg-panel" id="toolsg" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="ia" class="band">
+  <div class="wrap">
+    <div class="kick">Tech e IA</div>
+    <h2>Esta página é o meu case de IA</h2>
+    <p class="lead" style="margin-top:14px">Construí este portfólio com IA generativa, tratando a página como um produto: eu fui a product owner e a IA foi o time de execução. O processo foi o mesmo que uso em qualquer projeto: descobrir, prototipar, iterar com feedback e publicar.</p>
+    <div class="aicase">
+      <div class="roles">
+        <div><h3>O que foi meu</h3><ul>
+          <li>Posicionamento: processos, governança e PMO como foco, com CX e Produto como diferenciais</li>
+          <li>Conteúdo, escolha dos cases e checagem de cada fato</li>
+          <li>A ideia do board de cursos em Kanban estilo Jira</li>
+          <li>Priorização dos ajustes e aceite de cada versão</li></ul></div>
+        <div><h3>O que foi da IA</h3><ul>
+          <li>Estruturar e redigir os textos a partir dos meus currículos</li>
+          <li>Escrever o HTML, CSS e JavaScript da página</li>
+          <li>Propor alternativas de formato, cor e interação</li>
+          <li>Fazer uma revisão crítica com olhar de recrutador</li></ul></div>
+        <p class="rule">Regra que defini: nenhum número inventado. Onde não há dado real, o visual aparece marcado como ilustrativo.</p>
+      </div>
+      <ol class="rel" id="rel"></ol>
+    </div>
+    <h3 style="margin-top:44px">Como aplico IA no trabalho</h3>
+    <div class="ia">
+      <div><h3>Estruturar documentos</h3><p>Apoio de IA para organizar critérios, rascunhar normativas e estruturar formulários, como na governança de projetos, sempre com validação humana das áreas envolvidas.</p></div>
+      <div><h3>Automatizar rotinas</h3><p>Automação de processos e rotinas com Power Automate e Copilot Studio, e prompt engineering para tarefas repetitivas.</p></div>
+      <div><h3>Avaliar e homologar</h3><p>Avaliação de ferramentas, levantamento de requisitos, testes funcionais e homologação de sistemas com olhar de quem vai usar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="band cases">
+  <div class="wrap contact">
+    <div>
+      <div class="kick">Contato</div>
+      <h2>Vamos conversar sobre a sua vaga ou projeto</h2>
+      <p class="lead" style="margin-top:14px">Aberta a posições em projetos, processos, PMO, CX e Produto, e a projetos pontuais de mapeamento de processos, governança e experiência do cliente.</p>
+      <ul class="loc"><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Rio de Janeiro, RJ</li><li>Remoto</li><li>Híbrido no Rio</li></ul>
+    </div>
+    <div class="ticket">
+      <div class="ticket-h"><b>Abrir chamado</b><span>SLA de primeira resposta: o mais rápido que eu puder</span></div>
+      <div class="tk-ch">
+        <a class="tk-b" href="https://www.linkedin.com/in/marianavillarinho" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span><b>LinkedIn</b></span></a>
+        <div class="tk-mw">
+          <button type="button" class="tk-b" id="tk-mail" aria-expanded="false" aria-controls="tk-menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span><b>E-mail</b></span></button>
+          <div class="tk-menu" id="tk-menu" hidden>
+            <p>marianarvmaia@gmail.com</p>
+            <button type="button" id="tk-copy">Copiar e-mail</button>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=marianarvmaia@gmail.com&amp;su=Contato%20pelo%20portf%C3%B3lio&amp;body=Ol%C3%A1%2C%20Mariana!%0A%0AVi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade.%0A%0A" target="_blank" rel="noopener">Abrir no Gmail</a>
+            <a href="https://outlook.live.com/mail/0/deeplink/compose?to=marianarvmaia@gmail.com&amp;subject=Contato%20pelo%20portf%C3%B3lio&amp;body=Ol%C3%A1%2C%20Mariana!%0A%0AVi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade.%0A%0A" target="_blank" rel="noopener">Abrir no Outlook</a>
+            <a href="mailto:marianarvmaia@gmail.com?subject=Contato%20pelo%20portf%C3%B3lio&amp;body=Ol%C3%A1%2C%20Mariana!%0A%0AVi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade.%0A%0A">Outro app de e-mail</a>
+          </div>
+        </div>
+        <a class="tk-b" href="https://wa.me/5521981446354?text=Ol%C3%A1%2C%20Mariana!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg><span><b>WhatsApp</b></span></a>
+        <a class="tk-b" href="https://github.com/marianavillarinho" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg><span><b>GitHub</b></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lensflag" id="lensflag" hidden>Lente: <b></b><button type="button" id="lensoff" aria-label="Limpar lente">×</button></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="dlg" aria-label="Detalhes do curso"></dialog>
+
+<footer><div class="wrap"><span>Mariana Villarinho · Processos, Governança e PMO · Melhoria Contínua · Automação e IA · CX Operations</span><span>Ideia, conteúdo e decisões: Mariana. Código: IA.</span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const R=document.documentElement;
+const isDark=()=>R.dataset.theme?R.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+const syncTheme=()=>R.classList.toggle('is-dark',isDark());
+try{const t=localStorage.getItem('mv-theme');if(t)R.dataset.theme=t;}catch(e){}
+syncTheme();
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',syncTheme);
+new MutationObserver(syncTheme).observe(R,{attributes:true,attributeFilter:['data-theme']});
+$('#theme').onclick=()=>{R.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('mv-theme',R.dataset.theme)}catch(e){}};
+/* logo: MV em fluxo */
+$('#logo').innerHTML=`<svg width="50" height="36" viewBox="0 0 50 36" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1" y1="0" y2="0"><stop offset=".5" stop-color="currentColor"/><stop offset="1" stop-color="var(--acc)"/></linearGradient></defs><path class="mv" d="M5 30 V7 L15 21 L25 7 L34 30 L43 7" fill="none" stroke="url(#lg)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>${[[15,21],[25,7],[34,30]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2.4" fill="var(--bg)" stroke="currentColor" stroke-width="1.8"/>`).join('')}<circle cx="5" cy="30" r="3.8" fill="var(--bg)" stroke="currentColor" stroke-width="2.4"/><circle class="halo" cx="43" cy="7" r="6.5" fill="var(--acc)"/><circle cx="43" cy="7" r="4.2" fill="var(--acc)"/></svg>`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* value flow */
+const flow=[
+ {n:'Escutar',tag:'Customer Experience',h:'Entender a dor de quem usa',p:'Começo pelo cliente e pela operação: chamados, motivos de contato, NPS, churn e SLA mostram onde o processo quebra.',t:['NPS','Churn','SLA','Zendesk','Dynamics 365']},
+ {n:'Mapear',tag:'Processos',h:'Desenhar o as-is e o to-be',p:'Mapeio o processo de ponta a ponta com as áreas envolvidas, encontro gargalos e retrabalho e desenho o estado futuro.',t:['Miro','Jornada do cliente','VSM','Lean Six Sigma']},
+ {n:'Priorizar',tag:'Produto',h:'Decidir o que vem primeiro',p:'Traduzo a dor em problema claro, levo para o backlog e priorizo por impacto, benefício e risco com os stakeholders.',t:['Discovery','Roadmap','Backlog','OKR']},
+ {n:'Entregar',tag:'Projetos e PMO',h:'Colocar de pé com governança',p:'Cronograma, dependências, riscos, comitês e documentação normativa. Kanban ou Scrum, conforme o contexto.',t:['Jira','Kanban','Scrum','SoftExpert','Compliance']},
+ {n:'Medir',tag:'Dados e melhoria contínua',h:'Provar que melhorou e ajustar',p:'Indicadores, dashboards e relatórios executivos fecham o ciclo e alimentam a próxima rodada de melhoria.',t:['Power BI','Excel','KPIs','Relatórios executivos']}
+];
+let fi=0;
+$('#rail').insertAdjacentHTML('beforeend',flow.map((f,i)=>`<button type="button" class="step" data-i="${i}" aria-pressed="false"><i>${i+1}</i>${f.n}</button>`).join(''));
+const drawFlow=()=>{
+ document.querySelectorAll('.step').forEach((b,i)=>{b.setAttribute('aria-pressed',i===fi);b.classList.toggle('done',i<fi)});
+ $('#fill').style.width=(fi*20)+'%';
+ const f=flow[fi];
+ $('#panel').innerHTML=`<span class="tag">${f.tag}</span><h3>${f.h}</h3><p>${f.p}</p><ul>${f.t.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ $('#fcount').textContent=`${fi+1} de 5`;
+};
+$('#rail').addEventListener('click',e=>{const b=e.target.closest('.step');if(b){fi=+b.dataset.i;drawFlow()}});
+$('#fprev').onclick=()=>{fi=(fi+4)%5;drawFlow()};
+$('#fnext').onclick=()=>{fi=(fi+1)%5;drawFlow()};
+drawFlow();
+
+/* meters */
+const meters=[
+ {k:'proc',h:'Processos, governança e PMO',p:'Foco principal. Governança de projetos, mapeamento de ponta a ponta, cronogramas, comitês e melhoria contínua.',t:['PMO','Governança','BPM','Lean Six Sigma','Cronogramas','Gestão de riscos']},
+ {k:'cx',h:'Customer Experience',p:'Retenção, churn, jornada, casos críticos e fluxos de triagem e escalonamento.',t:['Retenção','NPS','Churn','SLA','Jornada','Negociação']},
+ {k:'prod',h:'Produto',p:'Ponte entre cliente e squads: dores para o backlog, requisitos, testes e homologação.',t:['Discovery','Backlog','Requisitos','Homologação','OKR']},
+ {k:'tech',h:'Tech e IA',p:'IA aplicada a processos, automação e as ferramentas que os times usam de verdade.',t:['Power Automate','Copilot Studio','Prompt engineering','Jira','Power BI']}
+];
+$('#meters').innerHTML=meters.map(m=>`<div class="meter" data-k="${m.k}"><h3>${m.h}</h3><p>${m.p}</p><ul>${m.t.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+/* jobs */
+const jobs=[
+ {y:'dez/24',s:'Planejamento e Gestão',ly:'pj',add:'governança, PMO e processos corporativos de ponta a ponta',w:'Dez/2024 a dez/2026',r:'Analista de Planejamento e Gestão Pleno',c:'PASA (Grupo Vale)',b:[
+  ['Estruturei e implementei, com meu gestor, a governança de projetos: processo, fluxos, formulários e documentação normativa no SoftExpert, alinhados com Compliance.','proc'],
+  ['Mapeei o estado atual e desenhei o estado futuro da jornada do beneficiário de ponta a ponta, com várias áreas e stakeholders.','proc cx prod'],
+  ['Defini e acompanhei KPIs, incluindo NPS e pesquisas de experiência do beneficiário, com relatórios executivos para decisão.','cx proc'],
+  ['Facilitei fóruns, comitês e cerimônias ágeis, com gestão de cronogramas, dependências, riscos e atas de liderança.','proc prod'],
+  ['Avaliei ferramentas, levantei requisitos e fiz testes funcionais e homologação de sistemas.','prod tech'],
+  ['Apliquei inteligência artificial na automação de processos e rotinas.','tech proc'],
+  ['Participei da reestruturação da tabulação de chamados no Microsoft Dynamics 365, junto com CX, para reduzir perda de informação.','cx tech']]},
+ {y:'ago/22',s:'CX Pleno, Retenção',ly:'cx',add:'processo criado do zero, leitura de churn e dados para Produto',w:'Ago/2022 a nov/2024',r:'Analista de Customer Experience Pleno, Retenção',c:'PEBMED (Afya)',b:[
+  ['Criei sozinha o processo de chargeback, antes inexistente, do desenho do fluxo à construção de evidências para recuperar valores.','proc cx'],
+  ['Desenvolvi a árvore de motivos de cancelamento e analisei as causas de churn, gerando insumos para Produto.','cx prod'],
+  ['Monitorei NPS, churn e SLA e direcionei ações corretivas e preventivas.','cx'],
+  ['Reestruturei os fluxos de triagem e escalonamento N2 e investiguei bugs com os squads de Produto e Tecnologia.','cx prod proc'],
+  ['Desenhei scripts de retenção no Zendesk e a trilha de retenção do bot de WhatsApp, com técnicas de negociação.','cx tech'],
+  ['Organizei e priorizei demandas em Jira, Miro e Trello.','proc tech']]},
+ {y:'mar/22',s:'CX Jr nos squads',ly:'cx',add:'convivência com Produto e Tecnologia e o ritmo das cerimônias ágeis',w:'Mar/2022 a ago/2022',r:'Analista de Customer Experience Jr',c:'PEBMED (Afya)',b:[
+  ['Representei CX nos squads de Produto e Tecnologia, em dailies e plannings, levando dores dos usuários para o backlog.','prod cx'],
+  ['Investiguei, documentei, priorizei e escalei bugs e incidentes até a resolução.','prod tech'],
+  ['Transformei dados de atendimento em insumos de discovery e melhoria de processos.','prod cx proc']]},
+ {y:'nov/21',s:'CX Jr',ly:'cx',add:'análise de jornadas, indicadores e negociação',w:'Nov/2021 a fev/2022',r:'Analista de Customer Experience Jr',c:'isaac',b:[
+  ['Analisei processos e jornadas para achar recorrências e oportunidades de melhoria.','proc cx'],
+  ['Monitorei indicadores operacionais com tabulação de chamados no Zendesk.','cx'],
+  ['Negociei débitos em aberto e conduzi cobrança ativa em demandas financeiras.','cx']]},
+ {y:'set/21',s:'Trainee CX',ly:'cx',add:'operação em alto volume e olhar para bugs e impacto',w:'Set/2021 a dez/2021',r:'Trainee em Customer Experience',c:'PEBMED (Afya)',b:[
+  ['Atendi em alto volume na Black Friday e escalei ao N2 bugs com avaliação de abrangência e impacto.','cx prod']]},
+ {y:'fev/21',s:'Relacionamento',ly:'cx',add:'base de atendimento e gestão de casos críticos',w:'Fev/2021 a set/2021',r:'Especialista em Relacionamento com Cliente',c:'Atento',b:[
+  ['Gestão de casos críticos até a resolução e oportunidades de upsell e cross-sell.','cx']]}
+];
+const story={
+ 'Atento':'Comecei no atendimento por telefone, resolvendo casos críticos e enxergando oportunidades de upsell e cross-sell.',
+ 'Trainee':'Entrei na PEBMED para a Black Friday, em alto volume, e aprendi a separar um problema isolado de um bug que atinge muita gente.',
+ 'isaac':'Analisei jornadas e indicadores, tabulei chamados para gerar dados e negociei débitos em aberto.',
+ 'CXJr':'Voltei à PEBMED como a voz de CX dentro dos squads de Produto e Tecnologia, levando as dores dos usuários para o backlog.',
+ 'CXPl':'Criei sozinha o processo de chargeback, estruturei a leitura de churn e reestruturei a triagem e o escalonamento N2.',
+ 'PASA':'Estruturei a governança de projetos com meu gestor, mapeei a jornada do beneficiário de ponta a ponta e facilitei comitês e cerimônias ágeis.'
+};
+const sk=j=>j.c==='Atento'?'Atento':j.c==='isaac'?'isaac':j.c.startsWith('PASA')?'PASA':j.r.startsWith('Trainee')?'Trainee':j.r.includes('Pleno')?'CXPl':'CXJr';
+const tj=jobs.slice().reverse();
+let curLens=null;
+const drawTl=()=>{
+ const has=k=>curLens&&k.split(' ').includes(curLens);
+ $('#vt').innerHTML=tj.map(j=>{const n=j.b.filter(([,k])=>has(k)).length;return `<li class="${j.ly}${curLens&&!n?' miss':''}"><div class="yr">${j.w.match(/\d{4}/)[0]}<small>${j.w}</small></div><span class="dot"></span><div class="it"><h3>${j.r} <span>· ${j.c}</span></h3><p>${story[sk(j)]}</p><p class="lv"><b>Na bagagem:</b> ${j.add}</p><details${curLens&&n?' open':''}><summary>Ver entregas <em class="${n?'on':''}">${n} de ${j.b.length} nesta lente</em></summary><ul>${j.b.map(([t,k])=>`<li class="${has(k)?'hit':''}">${t}</li>`).join('')}</ul></details></div></li>`}).join('')+
+ `<li class="now pj"><div class="yr">Hoje</div><span class="dot"></span><div class="it"><h3>Próximo capítulo</h3><p>Projetos, processos ou Produto, levando junto a escuta do cliente e o uso de IA no dia a dia.</p><div class="ctas" style="margin-top:14px"><a class="btn pri" href="#contato">Abra um chamado</a></div></div></li>`;
+};
+drawTl();
+
+/* lens */
+const lensMsg={proc:'Processos, governança e PMO: mapeamento de ponta a ponta, governança de projetos, comitês e melhoria contínua.',cx:'Customer Experience: retenção, churn, NPS, jornada e fluxos de atendimento.',prod:'Produto: ponte com squads, backlog, discovery, requisitos e homologação.',tech:'Tech e IA: automação com IA, ferramentas e homologação de sistemas.'};
+const lensDefault=$('#lensmsg').textContent;
+$('#lens').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const on=b.getAttribute('aria-pressed')!=='true';
+ document.querySelectorAll('#lens button').forEach(x=>x.setAttribute('aria-pressed',x===b&&on));
+ const k=on?b.dataset.l:null;
+ if(k)document.body.dataset.lens=k;else delete document.body.dataset.lens;
+ curLens=k;drawTl();vtScroll();lensAll(k);
+ document.querySelectorAll('.meter').forEach(m=>m.classList.toggle('on',m.dataset.k===k));
+ $('#lensmsg').textContent=k?lensMsg[k]+' A página inteira muda: perfil, cases, trajetória, cursos e ferramentas destacam o que importa nessa lente.':lensDefault;
+});
+
+const LK={proc:['proc','agil','qual','neg'],cx:['cx'],prod:['prod'],tech:['ia','dados']};
+const TG={proc:[0,4],cx:[1,2],prod:[4],tech:[3,2]};
+const lensAll=k=>{
+ document.querySelectorAll('.case').forEach((c,i)=>{const hit=!!k&&c.dataset.ls.split(' ').includes(k);c.classList.toggle('lhit',hit);const d=document.querySelectorAll('#cdots button')[i];if(d){d.classList.toggle('lhit',hit);d.classList.toggle('lmiss',!!k&&!hit)}});
+ document.querySelectorAll('#tgtabs button').forEach(b=>{const hit=!!k&&TG[k].includes(+b.dataset.i);b.classList.toggle('lhit',hit);b.classList.toggle('lmiss',!!k&&!hit)});
+ if(typeof drawKb==='function')drawKb();
+ const f=$('#lensflag');f.hidden=!k;if(k)f.querySelector('b').textContent=document.querySelector(`#lens button[data-l="${k}"]`).textContent;
+};
+
+/* chargeback as-is / to-be */
+const asis=[
+ ['Contestação chega','Sem fluxo definido nem responsável claro'],
+ ['Tratativa caso a caso','Sem padrão de análise ou de evidências'],
+ ['Sem base de dados','O fenômeno não era medido nem acompanhado'],
+ ['Churn invisível','Cancelamento via chargeback fora da leitura de churn']];
+const tobe=[
+ ['Entrada e registro','Toda contestação vira card no Kanban do Jira'],
+ ['Análise da contestação','Cruzamento com dados do usuário e do gateway Iugu'],
+ ['Construção de evidências','Dossiê padronizado para recuperar valores'],
+ ['Base e dashboard','Excel com recortes mensais e de perfil'],
+ ['Leitura de churn','Chargeback entra no mapa de churn voluntário e involuntário'],
+ ['Ritual de report','Relatório mensal para a empresa e pauta na cerimônia quinzenal de CX']];
+const steps=(el,arr,cls)=>{el.className='steps '+cls;el.innerHTML=arr.map((s,i)=>`<li><i>${cls==='asis'?'!':i+1}</i><div><b>${s[0]}</b><small>${s[1]}</small></div></li>`).join('')};
+const cb=$('#cbsteps');
+const setCb=t=>{$('#cb-asis').setAttribute('aria-pressed',!t);$('#cb-tobe').setAttribute('aria-pressed',t);steps(cb,t?tobe:asis,t?'tobe':'asis')};
+$('#cb-asis').onclick=()=>setCb(false);$('#cb-tobe').onclick=()=>setCb(true);setCb(true);
+
+/* dashboard dims (illustrative) */
+const dims=[
+ ['Volume mensal',['Jan','Fev','Mar','Abr','Mai','Jun'],[40,55,48,70,62,58]],
+ ['Titular x nome no cartão',['Igual','Divergente'],[72,28]],
+ ['Tempo até a contestação',['Até 7d','8 a 30d','31 a 60d','60d+'],[30,45,18,7]],
+ ['Recorrência do usuário',['1ª vez','2 vezes','3+'],[78,16,6]],
+ ['Tipo de plano',['Mensal','Anual'],[38,62]],
+ ['Forma de pagamento',['À vista','Parcelado'],[41,59]]];
+let di=0;
+const drawDim=()=>{
+ $('#dims').innerHTML=dims.map((d,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===di}">${d[0]}</button>`).join('');
+ $('#dimname').textContent=dims[di][0];
+ const [,l,v]=dims[di],mx=Math.max(...v);
+ $('#dimbars').innerHTML=l.map((x,i)=>`<div class="bar">${x}<span style="width:${v[i]/mx*100}%"></span></div>`).join('');
+};
+$('#dims').addEventListener('click',e=>{const b=e.target.closest('button');if(b){di=+b.dataset.i;drawDim()}});
+drawDim();
+
+/* governance flow */
+steps($('#govsteps'),[
+ ['Demanda entra pelo formulário','Estrutura única de intake, desenhada com apoio de IA'],
+ ['Checagem de duplicidade','Evita projetos e cotações com fornecedores repetidos'],
+ ['Avaliação de impacto, benefício e risco','Critérios claros e comparáveis entre projetos'],
+ ['Validação','Supervisão de Projetos e Resultados Estratégicos'],
+ ['Aprovação no SoftExpert','Fluxo construído com Compliance e regido pela Instrução Normativa']],'tobe');
+
+/* simulator */
+const sim=()=>{
+ const imp=+$('#s-imp').value,ben=+$('#s-ben').value,risk=+$('#s-risk').value,dup=$('#s-dup').checked;
+ $('#o-imp').textContent=imp;$('#o-ben').textContent=ben;$('#o-risk').textContent=risk;
+ const score=imp*2+ben*2-risk*1.5;
+ let c,h,p;
+ if(dup){c='stop';h='Consolidar com o que já existe';p='Antes de seguir, a demanda é unida ao projeto ou à cotação parecida. Isso evita gasto duplicado.'}
+ else if(score>=11){c='go';h='Seguir para validação';p='Impacto e benefício compensam o risco. A demanda vai para validação e depois para o fluxo de aprovação.'}
+ else if(score>=6){c='hold';h='Refinar antes de aprovar';p='Vale detalhar benefícios ou um plano de mitigação de riscos antes de levar adiante.'}
+ else{c='stop';h='Voltar para o backlog';p='Por enquanto a relação entre benefício e risco não justifica o investimento.'}
+ const v=$('#verdict');v.className='verdict '+c;v.innerHTML=`<b>${h}</b><p>${p}</p>`;
+};
+['#s-imp','#s-ben','#s-risk','#s-dup'].forEach(s=>$(s).addEventListener('input',sim));sim();
+
+/* recomendações: para linkar o perfil de alguém, preencha "in" com a URL do LinkedIn da pessoa */
+const vozes=[
+ {n:'Hugo Vasconcelos',in:'',cargo:'Gestor direto no PASA',d:'dez/2026',q:'Como é a Mariana planejando e estruturando?',
+  ex:'Recomendo seu trabalho para a <mark>estruturação de novos processos</mark> e para a condução de atividades que requerem planejamento prévio, organização e monitoramento; possui uma <mark>análise crítica aguçada</mark> e capacidade de síntese e objetividade notáveis.',
+  full:'Mariana é uma profissional extremamente dedicada e com um senso de autocrítica maduro. Durante as diversas trocas e interações, busca sempre mais conhecimentos e se aprofunda sobre os temas, almejando também evoluir e se capacitar continuamente.\nRecomendo seu trabalho para a estruturação de novos processos e para a condução de atividades que requerem planejamento prévio, organização e monitoramento; possui uma análise crítica aguçada e capacidade de síntese e objetividade notáveis.\nMariana possui grande facilidade com recursos digitais, inteligência artificial e sistemas em geral. Destaque para sua capacidade em absorver novos aprendizados e dominar rapidamente ferramentas complexas.',
+  t:['Estruturação de processos','Planejamento','Análise crítica','IA e sistemas','Aprendizado rápido']},
+ {n:'Enilson Silva',in:'',cargo:'Colega de equipe no PASA',d:'dez/2026',q:'Como é trabalhar com a Mariana?',
+  ex:'É uma profissional com <mark>olhar analítico, foco em projetos</mark> e uma <mark>busca constante por melhorias</mark>. Tem facilidade em enxergar oportunidades, propor caminhos e contribuir para que as coisas aconteçam de forma cada vez melhor.',
+  full:'Tive a oportunidade de trabalhar com a Mariana e uma das coisas que mais marcaram nossa parceria foram as trocas sempre naturais, leves e, ao mesmo tempo, muito ricas. É uma profissional com olhar analítico, foco em projetos e uma busca constante por melhorias. Tem facilidade em enxergar oportunidades, propor caminhos e contribuir para que as coisas aconteçam de forma cada vez melhor.\n\nAlém da competência profissional, é alguém com quem o trabalho flui e as ideias se complementam. Foi muito bom compartilhar essa experiência e aprender juntos. Sorte de quem tem Mariana no time.',
+  t:['Olhar analítico','Foco em projetos','Melhoria contínua','Colaboração']},
+ {n:'Larissa Alves',in:'',cargo:'Gestora direta na PEBMED (Afya)',d:'jan/2022',q:'Como foi a Mariana no time de CX?',
+  ex:'Ela é empenhada e <mark>rapidamente dominou os processos internos</mark> da área. Além disso, demonstrou <mark>excelentes competências no relacionamento com o usuário</mark>.',
+  full:'Trabalhei com a Marianna na área de CX na PEBMED. Ela é empenhada e rapidamente dominou os processos internos da área. Além disso, demonstrou excelentes competências no relacionamento com o usuário. Ela é uma profissional de muito potencial e agrega muito valor a qualquer time que ela passe.',
+  t:['Customer Experience','Processos','Relacionamento com o usuário']}
+];
+const ini=n=>n.split(' ').map(x=>x[0]).slice(0,2).join('');
+$('#vozes').innerHTML=vozes.map((v,i)=>{const who=`<b>${esc(v.n)}</b><span>${esc(v.cargo)}</span>`;return `<article class="voz"><div class="voz-h"><span>Resposta ${i+1} de 3</span><span>Recomendação no LinkedIn · ${v.d}</span></div><div class="voz-b"><div class="voz-q">${esc(v.q)}</div><blockquote>${v.ex}</blockquote><div class="full">${esc(v.full)}</div><button type="button" class="more" aria-expanded="false">Ler recomendação completa</button><div class="tags">${v.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div><div class="voz-f"><i>${ini(v.n)}</i><div>${v.in?`<a href="${esc(v.in)}" target="_blank" rel="noopener">${who}</a>`:who}</div></div></article>`}).join('');
+$('#vozes').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;const c=b.closest('.voz'),o=c.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Mostrar só o destaque':'Ler recomendação completa'});
+
+/* processo do case de IA */
+const rel=[
+ ['Discovery','Defini o público (recrutadores de projetos, processos, CX e Produto), o posicionamento e o que a página precisava provar.',['Público','Posicionamento','Escolha dos cases']],
+ ['Protótipo','A IA montou a primeira versão completa a partir dos meus currículos e das minhas ideias, como o board de cursos em Kanban.',['Conteúdo','Estrutura','Interações']],
+ ['Ciclos de feedback','Testo como usuária e com olhar de recrutadora, priorizo os ajustes e a IA implementa. Cada ciclo valida forma, conteúdo e veracidade.',['Usabilidade','Identidade visual','Prova social','Veracidade']],
+ ['Publicação e melhoria contínua','Página publicada e atualizada conforme surgem novos cases, cursos e aprendizados.',['GitHub Pages','Backlog vivo']]
+];
+$('#rel').innerHTML=rel.map((r,i)=>`<li><b>${i+1}</b><div><h4>${r[0]}</h4><p>${r[1]}</p><div class="chg">${r[2].map(x=>`<span>${x}</span>`).join('')}</div></div></li>`).join('');
+
+/* NPS */
+steps($('#npssteps'),[
+ ['Resposta chega ao painel','Nota e comentário do beneficiário na pesquisa de NPS'],
+ ['Classificação pela árvore','Grupo da nota, tema e categoria do comentário'],
+ ['Prioridade','Separação entre solicitações e casos de alta prioridade'],
+ ['Encaminhamento','O Analista de CX leva cada caso para a área responsável'],
+ ['Relatórios','Comentários viram dados para priorizar melhorias'],
+ ['Automação no painel','A Solvs aplica a mesma lógica, validada em homologação']],'tobe');
+const npsEx=[
+ {n:3,c:'Estou esperando a autorização do exame há semanas e ninguém me dá retorno.',g:'Detrator',t:'Autorização',p:'Alta prioridade',d:'Encaminhar à área responsável com urgência'},
+ {n:5,c:'Quero saber como incluir meu filho como dependente.',g:'Detrator',t:'Cadastro',p:'Solicitação',d:'Encaminhar para quem trata cadastro'},
+ {n:7,c:'O atendimento foi bom, mas o app trava quando abro a carteirinha.',g:'Neutro',t:'Canais digitais',p:'Melhoria',d:'Registrar no relatório de melhorias'},
+ {n:10,c:'Fui muito bem atendida na central, resolveram tudo na hora.',g:'Promotor',t:'Atendimento',p:'Elogio',d:'Compartilhar com a equipe'}];
+let ni=0;
+const drawNps=()=>{
+ $('#npsex').innerHTML=npsEx.map((e,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===ni}">Nota ${e.n}</button>`).join('');
+ const e=npsEx[ni];
+ $('#npsout').innerHTML=`<blockquote class="npsq">“${e.c}”</blockquote><ol class="tree">${[['Nota '+e.n,e.g],['Tema',e.t],['Tipo',e.p],['Próximo passo',e.d]].map(([a,b],i)=>`<li style="animation-delay:${i*90}ms"><span>${a}</span><b>${b}</b></li>`).join('')}</ol>`;
+};
+$('#npsex').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ni=+b.dataset.i;drawNps()}});
+drawNps();
+
+/* planilha de recolocação */
+steps($('#rsteps'),[
+ ['Coleta da vaga','Classificada como Plano A, Plano B ou Extra'],
+ ['Registro padronizado','Modelo de trabalho, contrato, senioridade, localidade, link e encerramento'],
+ ['Candidatura','Ao marcar "Currículo enviado", a data de aplicação é preenchida sozinha'],
+ ['Alerta de prazo','Aviso quando faltam 3 dias ou menos para a vaga encerrar'],
+ ['Entrevistas','Formato, com quem é e endereço ou link da chamada'],
+ ['Aprendizado','Versão do currículo, pretensão e motivo de recusa orientam o próximo ajuste'],
+ ['Virou aplicativo','O uso real definiu o backlog do Kandidata, desenvolvido em parceria']],'tobe');
+const sheetTabs=[
+ ['Vagas',()=>`<div class="chips">${['Plano A, B ou Extra','Vaga','Empresa','Modelo de trabalho','Tipo de contrato','Senioridade','Localidade','Link','Encerramento','Status','Data de aplicação','Alerta de prazo','Versão do currículo','Pretensão salarial','Motivo de recusa'].map(c=>`<span>${c}</span>`).join('')}</div>`],
+ ['Dashboard',()=>`<div class="bars">${[['Coletadas',100],['Enviadas',70],['Avançaram',30],['Entrevista',15],['Sem retorno',40]].map(([l,v])=>`<div class="bar" style="grid-template-columns:96px minmax(0,1fr)">${l}<span style="width:${v}%"></span></div>`).join('')}</div><div class="chips" style="margin-top:14px"><span>Vagas no mês</span><span>Status</span><span>Plano A x B x Extra</span><span>Plataforma</span><span>Modelo de trabalho</span></div>`],
+ ['Entrevistas',()=>`<div class="chips">${['Formato: online ou presencial','Com quem é a entrevista','Endereço ou link da chamada'].map(c=>`<span>${c}</span>`).join('')}</div>`]
+];
+const drawSheet=i=>{$('#sheet').innerHTML=sheetTabs[i][1]();$('#sheetname').textContent=sheetTabs[i][0];document.querySelectorAll('#sheettabs button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.t===i))};
+$('#sheettabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)drawSheet(+b.dataset.t)});
+drawSheet(0);
+
+/* ferramentas e métodos */
+const tg=[
+ ['Gestão e colaboração','Onde organizo demandas, fluxos e alinhamentos.',['Jira','Miro','Trello','SoftExpert','Slack']],
+ ['Atendimento, CRM e pesquisas','Onde aprendi a ler o cliente a partir dos chamados e das pesquisas de satisfação.',['Zendesk','Microsoft Dynamics 365','Wootric']],
+ ['Dados e indicadores','Como transformo operação em decisão.',['Power BI','Excel','NPS','Churn','SLA','KPIs']],
+ ['Automação e IA','Como ganho velocidade sem perder rigor.',['Power Automate','Copilot Studio','Prompt engineering','Agentes de IA','IA generativa']],
+ ['Métodos','O jeito de pensar por trás das ferramentas.',['Scrum','Kanban','OKR','Lean Six Sigma','Value Stream Mapping','Mapeamento de processos','Product Discovery','Design Sprint 2.0','Roadmap e priorização','Requisitos, testes e homologação']]
+];
+$('#tgtabs').innerHTML=tg.map((g,i)=>`<button type="button" role="tab" data-i="${i}" aria-selected="${i===0}" aria-pressed="${i===0}">${g[0]}<small>${g[2].length}</small></button>`).join('');
+const drawTg=i=>{
+ document.querySelectorAll('#tgtabs button').forEach(b=>{const on=+b.dataset.i===i;b.setAttribute('aria-pressed',on);b.setAttribute('aria-selected',on)});
+ $('#toolsg').innerHTML=`<p>${tg[i][1]}</p><div class="tg-items">${tg[i][2].map((x,j)=>`<span style="animation-delay:${j*45}ms">${x}</span>`).join('')}</div>`;
+};
+$('#tgtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)drawTg(+b.dataset.i)});
+drawTg(0);
+
+/* trajetória avança com a rolagem */
+let vtTick=false;
+const vtScroll=()=>{vtTick=false;const items=[...document.querySelectorAll('#vt>li')];if(!items.length)return;const mid=innerHeight*0.5;let cur=-1;items.forEach((li,i)=>{if(li.getBoundingClientRect().top<mid)cur=i});items.forEach((li,i)=>{li.classList.toggle('past',i<cur);li.classList.toggle('cur',i===cur)})};
+addEventListener('scroll',()=>{if(!vtTick){vtTick=true;requestAnimationFrame(vtScroll)}},{passive:true});
+vtScroll();
+/* cases carousel */
+const track=$('#track'),dots=[...document.querySelectorAll('#cdots button')];
+let ci=0;
+const goCase=i=>{ci=Math.max(0,Math.min(dots.length-1,i));track.scrollTo({left:track.clientWidth*ci+ci*20,behavior:'smooth'});syncCase()};
+const syncCase=()=>{dots.forEach((d,i)=>d.setAttribute('aria-pressed',i===ci));$('#cprev').disabled=ci===0;$('#cnext').disabled=ci===dots.length-1};
+$('#cprev').onclick=()=>goCase(ci-1);$('#cnext').onclick=()=>goCase(ci+1);
+dots.forEach((d,i)=>d.onclick=()=>goCase(i));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')goCase(ci+1);if(e.key==='ArrowLeft')goCase(ci-1)});
+track.addEventListener('scroll',()=>{const n=Math.round(track.scrollLeft/(track.clientWidth+20));if(n!==ci){ci=n;syncCase()}},{passive:true});
+syncCase();
+
+/* kanban */
+const L={proc:'Processos',prod:'Produto',agil:'Agilidade',ia:'IA',dados:'Dados',neg:'Negócios',qual:'Qualidade'};
+const courses=[
+ {id:'MV-101',ap:'Enxergar o fluxo de ponta a ponta e onde ele quebra. Usei no as-is e to-be do chargeback e da jornada do beneficiário.',org:'Alura',sk:['Lean Six Sigma', 'VSM', 'Lean', 'RPA'],t:'Modelagem e Melhorias de Processos de Negócios',d:'Alura · trilha com 8 cursos: Lean Six Sigma, VSM, Lean e RPA',l:'proc',h:62,s:'done'},
+ {id:'MV-102',ap:'Partir do problema do usuário antes da solução. Usei ao levar insumos de churn para Produto e ao tratar este portfólio como produto.',org:'Alura',sk:['Product Discovery', 'Design Sprint 2.0', 'Roadmap', 'Priorização', 'Validação'],t:'Gestão de Produtos',d:'Alura · Discovery, Design Sprint 2.0, roadmap, priorização e validação',l:'prod',h:46,s:'done'},
+ {id:'MV-103',ap:'Dar visibilidade ao fluxo e controlar o trabalho em andamento. Na Afya, todas as minhas demandas passavam pelo Jira, e no PASA construí do zero a página da área no Loop, com o quadro.',org:'Alura',sk:['Métricas de fluxo', 'Cadências', 'Múltiplas equipes', 'Portfólio'],t:'Kanban',d:'Alura · métricas, cadências, múltiplas equipes e gestão de portfólio',l:'agil',h:42,s:'done'},
+ {id:'MV-104',ap:'Argumentar a partir do interesse do outro lado. Usei nos scripts de retenção no Zendesk e na trilha do bot de WhatsApp.',org:'Alura',sk:['Técnicas de negociação', 'Negociação para líderes'],t:'Negociação',d:'Alura · práticas essenciais, técnicas avançadas e negociação para líderes',l:'neg',h:30,s:'done'},
+ {id:'MV-105',ap:'Ligar metas a resultados mensuráveis e alinhar prioridades entre áreas.',org:'Alura',sk:['OKR', 'Metas ágeis'],t:'OKR: construindo metas ágeis',d:'Alura',l:'agil',h:6,s:'done'},
+ {id:'MV-106',ap:'Automatizar o repetitivo e ganhar velocidade sem perder rigor. Usei em rotinas no PASA, na governança de projetos e na minha planilha de recolocação.',org:'Alura',sk:['Power Automate', 'Copilot Studio', 'Prompt engineering', 'Agentes de IA'],t:'Carreira IA para Automação de Processos',d:'Alura · Power Automate, Copilot Studio, prompt engineering e agentes de IA',l:'ia',s:'done'},
+ {id:'MV-107',ap:'Escolher entre Kanban e Scrum conforme o contexto. Usei na facilitação de cerimônias ágeis e comitês no PASA.',org:'Alura',sk:['Kanban', 'Scrum'],t:'Masterclass de Agilidade: Kanban e Scrum',d:'Alura',l:'agil',s:'done'},
+ {id:'MV-108',ap:'Tratar dado como ativo, com dono, qualidade e regra de uso.',org:'Alura',t:'Governança de Dados',d:'Alura',l:'dados',s:'done'},
+ {id:'MV-109',ap:'Olhar o negócio como um todo, ligando operação a resultado.',org:'Alura',t:'Gestão de Negócios',d:'Alura',l:'neg',s:'done'},
+ {id:'MV-110',ap:'A base do Lean Six Sigma para reduzir desperdício e variação nos processos.',org:'FM2S',sk:['Lean Six Sigma', 'DMAIC'],t:'Lean Six Sigma Yellow Belt',d:'FM2S',l:'qual',h:24,s:'done'},
+ {id:'MV-114',ap:'Dar método ao que já fazia na ponte com squads: discovery, priorização e backlog. Aplico ao transformar dores do cliente em requisitos e ao homologar entregas com Produto.',org:'PM3',sk:['Discovery','Priorização','Roadmap','Backlog','Histórias de usuário','Métricas de produto'],t:'Product Management',d:'PM3 · discovery, priorização, roadmap, backlog, histórias de usuário, métricas de produto e squads ágeis',l:'prod',h:40,s:'wip'},
+ {id:'MV-115',ap:'Ir além de usar IA como assistente e construir produtos com ela, do MVP à validação com usuários. Aplico na construção deste portfólio, tratado como produto.',org:'PM3',sk:['Discovery com IA','MVP','n8n','Claude Code','Lovable','IA responsável'],t:'AI Product Builder',d:'PM3 · discovery com IA, escopo de MVP, automações com n8n, agentes com Claude Code, apps com Lovable e uso responsável de IA',l:'ia',s:'wip'},
+ {id:'MV-111',ap:'DMAIC e ferramentas estatísticas para conduzir projetos de melhoria de ponta a ponta.',org:'FM2S',sk:['Green Belt', 'Black Belt', 'DMAIC'],t:'Lean Six Sigma Black Belt',d:'FM2S · inclui Green Belt · previsão mar/2027',l:'qual',h:180,s:'wip',p:true},
+ {id:'MV-116',ap:'Integrar sistemas e automatizar fluxos ponta a ponta, complementando o Power Automate. Próximo passo para as automações de rotina que já faço.',org:'Stack',sk:['n8n','Automação'],t:'n8n: crie sua própria máquina de eficiência',d:'Stack',l:'ia',s:'back'},
+ {id:'MV-117',org:'FIAP Pós Tech',t:'Pós-graduação em Digital Product Management',d:'FIAP Pós Tech',l:'prod',s:'back'},
+ {id:'MV-112',org:'Scrum.org',t:'PSM I, Professional Scrum Master',d:'Sugestão de próximo passo',l:'agil',s:'back',ph:true},
+ {id:'MV-113',org:'A definir',t:'Power BI avançado',d:'Sugestão de próximo passo',l:'dados',s:'back',ph:true}
+];
+const cols=[['back','Backlog'],['wip','Em andamento'],['done','Concluído']];
+const KEY='mv-kb-v2';
+let state={};
+const fresh=()=>Object.fromEntries(courses.map(c=>[c.id,c.s]));
+try{state=JSON.parse(localStorage.getItem(KEY))||fresh()}catch(e){state=fresh()}
+courses.forEach(c=>{if(!state[c.id])state[c.id]=c.s});
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
+let filt='all';
+$('#kbf').innerHTML=[['all','Todos']].concat(Object.entries(L)).map(([k,v])=>`<button type="button" data-f="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('');
+$('#kbf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filt=b.dataset.f;document.querySelectorAll('#kbf button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawKb()});
+const next={back:'wip',wip:'done',done:'back'};
+const drawKb=()=>{
+ $('#board').innerHTML=cols.map(([k,n])=>{
+  const list=courses.filter(c=>state[c.id]===k&&(filt==='all'||c.l===filt));
+  return `<div class="col" data-col="${k}"><div class="col-h">${n}<em>${list.length}${k==='wip'?' · WIP 3':''}</em></div><div class="cards">${list.map(c=>`<div class="kc${c.ph?' ph':''}${curLens?(LK[curLens].includes(c.l)?' lhit':' lmiss'):''}" draggable="true" data-id="${c.id}"><button type="button" class="open" data-id="${c.id}" aria-label="Abrir ${esc(c.t)}"><span class="t" style="display:block">${esc(c.t)}</span><span class="d" style="display:block">${esc(c.d)}</span>${c.ap?`<span class="ap"><b>O que levo</b> · abrir</span>`:''}</button>${state[c.id]==='wip'?'<div class="bar2"><i></i></div>':''}<div class="m"><span class="key">${c.id}</span><span class="lbl L-${c.l}">${L[c.l]}</span>${c.h?`<span class="h">${c.h} h</span>`:''}<button type="button" class="mv" data-id="${c.id}" aria-label="Mover ${esc(c.t)} para ${cols.find(x=>x[0]===next[state[c.id]])[1]}"${c.h?'':' style="margin-left:auto"'}>→</button></div></div>`).join('')}</div></div>`}).join('');
+ $('#kbh').textContent=courses.filter(c=>state[c.id]==='done'&&c.h).reduce((a,c)=>a+c.h,0)+' h';
+ fitCols();
+};
+const kbOpen=new Set();const KMAX=3;
+const fitCols=()=>document.querySelectorAll('#board .col').forEach(col=>{
+ const k=[...col.querySelectorAll('.cards>.kc')],o=kbOpen.has(col.dataset.col);
+ const m=col.querySelector('.col-more');if(m)m.remove();
+ k.forEach((c,i)=>c.hidden=!o&&i>=KMAX);
+ if(k.length>KMAX)col.insertAdjacentHTML('beforeend',`<button type="button" class="col-more" data-col="${col.dataset.col}" aria-expanded="${o}">${o?'Mostrar menos':'Ver mais '+(k.length-KMAX)}</button>`);
+});
+drawKb();
+let dragId=null;
+const board=$('#board');
+board.addEventListener('dragstart',e=>{const c=e.target.closest('.kc');if(!c)return;dragId=c.dataset.id;c.classList.add('drag');try{e.dataTransfer.setData('text/plain',dragId);e.dataTransfer.effectAllowed='move'}catch(x){}});
+board.addEventListener('dragend',()=>{dragId=null;document.querySelectorAll('.kc.drag,.col.over').forEach(x=>x.classList.remove('drag','over'))});
+board.addEventListener('dragover',e=>{const col=e.target.closest('.col');if(!col||!dragId)return;e.preventDefault();document.querySelectorAll('.col.over').forEach(x=>x!==col&&x.classList.remove('over'));col.classList.add('over')});
+board.addEventListener('drop',e=>{const col=e.target.closest('.col');if(!col||!dragId)return;e.preventDefault();state[dragId]=col.dataset.col;save();dragId=null;drawKb()});
+board.addEventListener('click',e=>{const cm=e.target.closest('.col-more');if(cm){const c=cm.dataset.col;kbOpen.has(c)?kbOpen.delete(c):kbOpen.add(c);fitCols();return}const o=e.target.closest('.open');if(o){openCard(o.dataset.id);return}const b=e.target.closest('.mv');if(!b)return;const id=b.dataset.id;state[id]=next[state[id]];save();drawKb();const nb=document.querySelector(`.mv[data-id="${id}"]`);if(nb)nb.focus()});
+const SN={back:'Backlog',wip:'Em andamento',done:'Concluído'};
+const openCard=id=>{
+ const c=courses.find(x=>x.id===id),st=state[id];
+ const certUrl=c.cert||'https://www.linkedin.com/in/marianavillarinho/details/certifications/';
+ const cert=c.ph?'<div class="cert"><span>Sugestão de próximo passo, ainda não iniciado.</span></div>':st==='done'?`<div class="cert"><span>${c.cert?'Certificado com código de verificação.':'Certificado disponível no LinkedIn, na seção de licenças e certificados.'}</span><a class="btn pri" href="${certUrl}" target="_blank" rel="noopener">Ver certificado</a></div>`:'<div class="cert"><span>Certificado disponível ao concluir.</span></div>';
+ $('#dlg').innerHTML=`<div class="dlg-h"><span>${c.id} · ${L[c.l]}</span><button type="button" id="dlgx" aria-label="Fechar">×</button></div><div class="dlg-b"><span class="lbl L-${c.l}" style="padding:2px 8px;border-radius:4px;font-weight:600;font-size:13px">${L[c.l]}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><div class="dlg-f"><div>Status<b>${SN[st]}</b></div><div>Instituição<b>${esc(c.org||'')}</b></div><div>Carga horária<b>${c.h?c.h+' h':'Não informada'}</b></div></div>${c.ap?`<p style="margin:-6px 0 16px;color:var(--ink)"><b>O que levo:</b> ${esc(c.ap)}</p>`:''}${c.sk?`<div class="chips" style="margin-bottom:16px">${c.sk.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}${cert}</div>`;
+ $('#dlgx').onclick=()=>$('#dlg').close();
+ try{$('#dlg').showModal()}catch(e){$('#dlg').setAttribute('open','')}
+};
+$('#dlg').addEventListener('click',e=>{if(e.target===$('#dlg'))$('#dlg').close()});
+$('#lensoff').onclick=()=>{const b=document.querySelector('#lens button[aria-pressed="true"]');if(b)b.click()};
+$('#kbreset').onclick=()=>{state=fresh();save();drawKb()};
+
+/* copy helpers */
+const copy=async(txt,btn)=>{const o=btn.textContent;try{await navigator.clipboard.writeText(txt);btn.textContent='Copiado'}catch(e){btn.textContent='Não foi possível copiar'}setTimeout(()=>btn.textContent=o,1800)};
+{const cvb=document.getElementById('cvbtn');let dl=null,cvBlob=null;
+try{window.claude?.use?.('downloads')?.then(n=>{dl=n;if(n)fetch(cvb.getAttribute('href')).then(r=>r.ok?r.blob():null).then(b=>{cvBlob=b}).catch(()=>{})}).catch(()=>{})}catch(e){}
+if(cvb)cvb.addEventListener('click',async e=>{if(!dl)return;e.preventDefault();const t=cvb.textContent;
+ try{const b=cvBlob||await (await fetch(cvb.getAttribute('href'))).blob();await dl.save({filename:'Mariana Villarinho - Currículo.pdf',data:b});cvb.textContent='Currículo baixado'}
+ catch(x){cvb.textContent=x&&x.code==='declined'?t:'Não foi possível baixar'}
+ setTimeout(()=>cvb.textContent=t,2500)});}
+const toast=t=>{const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('show'),2400)};
+const copyText=async t=>{try{await navigator.clipboard.writeText(t);return true}catch(e){try{const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');ta.remove();return ok}catch(x){return false}}};
+const tkm=$('#tk-mail'),tkMenu=$('#tk-menu');
+const setMenu=o=>{tkMenu.hidden=!o;tkm.setAttribute('aria-expanded',o)};
+if(tkm){
+ tkm.addEventListener('click',e=>{e.stopPropagation();setMenu(tkMenu.hidden)});
+ $('#tk-copy').addEventListener('click',async()=>{const ok=await copyText('marianarvmaia@gmail.com');toast(ok?'E-mail copiado':'Não deu para copiar. O e-mail é marianarvmaia@gmail.com');setMenu(false)});
+ tkMenu.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+ document.addEventListener('click',e=>{if(!e.target.closest('.tk-mw'))setMenu(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!tkMenu.hidden){setMenu(false);tkm.focus()}});
+}
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,b)));
+
+}
+</script>
+</body>
+</html>
